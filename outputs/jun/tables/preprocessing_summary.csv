@@ -1,0 +1,2 @@
+raw_rows,train_rows,val_rows,test_rows,vocabulary_size,max_sequence_length,min_word_count,pad_token,pad_id,unk_token,unk_id
+404290,323432,40429,40429,44819,50,2,<PAD>,0,<UNK>,1

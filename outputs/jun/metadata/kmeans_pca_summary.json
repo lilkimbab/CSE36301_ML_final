@@ -1,0 +1,10 @@
+{
+  "sample_n": 5000,
+  "kmeans_k": 5,
+  "pca_components": 2,
+  "pca_explained_variance_ratio": [
+    0.6097720861434937,
+    0.1790405660867691
+  ],
+  "pca_explained_variance_ratio_sum": 0.7888126373291016
+}

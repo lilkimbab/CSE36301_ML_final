@@ -1,0 +1,13 @@
+{
+  "model_name": "word2vec_siamese_lstm",
+  "encoder_name": "shared_lstm_encoder",
+  "embedding_source": "word2vec_skipgram",
+  "vocab_size": 44819,
+  "embedding_dim": 100,
+  "max_seq_len": 50,
+  "lstm_units": 64,
+  "dense_units": 128,
+  "dropout_rate": 0.3,
+  "mask_zero": false,
+  "parameter_count": 4565357
+}

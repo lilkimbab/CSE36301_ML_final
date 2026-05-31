@@ -1,0 +1,13 @@
+{
+  "raw_rows": 404290,
+  "train_rows": 323432,
+  "val_rows": 40429,
+  "test_rows": 40429,
+  "vocabulary_size": 44819,
+  "max_sequence_length": 50,
+  "min_word_count": 2,
+  "pad_token": "<PAD>",
+  "pad_id": 0,
+  "unk_token": "<UNK>",
+  "unk_id": 1
+}

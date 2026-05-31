@@ -1,0 +1,7 @@
+{
+  "python_version": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.35",
+  "tensorflow_version": "2.20.0",
+  "gpu_summary": "/bin/sh: 1: nvidia-smi: not found",
+  "working_directory": "/content/CSE36301_ML_final"
+}

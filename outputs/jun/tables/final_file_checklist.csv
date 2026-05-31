@@ -1,0 +1,14 @@
+relative_path,exists,size_mb
+outputs/results/siamese_lstm_results.csv,True,0.0008459091186523438
+outputs/jun/tables/metrics_summary.csv,True,0.0008459091186523438
+outputs/jun/tables/training_history.csv,True,0.0006265640258789062
+outputs/jun/tables/threshold_search_validation.csv,True,0.0056514739990234375
+outputs/jun/tables/threshold_comparison_val_test.csv,True,0.0006265640258789062
+outputs/jun/tables/test_predictions.csv,True,11.677069664001465
+outputs/jun/tables/pair_similarity_scores.csv,True,3.147418975830078
+outputs/jun/tables/pair_similarity_summary.csv,True,0.00031375885009765625
+outputs/jun/tables/kmeans_lstm_pca_points.csv,True,0.39644718170166016
+outputs/jun/tables/kmeans_cluster_summary.csv,True,0.00047969818115234375
+outputs/jun/models/siamese_lstm_final.keras,True,52.307677268981934
+outputs/jun/models/shared_lstm_encoder.keras,True,17.279006004333496
+outputs/jun/metadata/README_outputs.md,True,0.002452850341796875

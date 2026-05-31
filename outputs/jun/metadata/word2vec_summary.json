@@ -1,0 +1,11 @@
+{
+  "embedding_source": "word2vec_skipgram",
+  "word2vec_success": true,
+  "word2vec_time_sec": 140.4841432571411,
+  "word2vec_training_pairs": 323432,
+  "word2vec_sentences": 646864,
+  "embedding_dim": 100,
+  "vocabulary_size": 44819,
+  "matched_words": 44816,
+  "matched_ratio": 0.999933064102278
+}

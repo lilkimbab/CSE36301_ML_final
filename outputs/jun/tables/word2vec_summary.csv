@@ -1,0 +1,2 @@
+embedding_source,word2vec_success,word2vec_time_sec,word2vec_training_pairs,word2vec_sentences,embedding_dim,vocabulary_size,matched_words,matched_ratio
+word2vec_skipgram,True,140.4841432571411,323432,646864,100,44819,44816,0.999933064102278
