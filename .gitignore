@@ -1,9 +1,21 @@
 
-data/
-sample_data/
+# Ignore everything
+/*
+
+# Allow only specific files
+!/.gitignore
+!/03_siamese_lstm_jun_data_only.ipynb
+!/outputs/
+
+# Inside outputs, ignore heavy sub-folders
+/outputs/for_lstm/
+/outputs/for_bert/
+/outputs/jun/arrays/
+/outputs/jun/models/
+
+# Data files
+*.csv.zip
 *.zip
-*.npy
-*.pkl
-outputs/for_lstm/
-outputs/for_bert/
-outputs/jun/arrays/
+/data/
+/splits/
+/sample_data/
